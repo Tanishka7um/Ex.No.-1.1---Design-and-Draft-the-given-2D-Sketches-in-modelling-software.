@@ -26,6 +26,8 @@ Add horizontal construction dimensions for the side centers: 47 mm left and righ
 vertical centerline.
 <img width="272" height="407" alt="Screenshot 2026-10-05 111454" src="https://github.com/user-attachments/assets/61475409-a7ca-4b06-b9e4-cf832f9002ab" />
 
+
+
 STEP 2: Draw Central Geometry
 Switch back to normal lines (X to toggle off Construction).
 Central Pitch Circles & Slots:
@@ -63,6 +65,8 @@ maintaining Tangent relationships on both sides
 
 <img width="580" height="914" alt="WhatsApp Image 2026-10-07 at 10 25 49 PM (1)" src="https://github.com/user-attachments/assets/487e137b-86ba-4745-9d8b-6e0eb20ec043" />
 
+
+
 STEP 5: Trim and Finalize
 Select the Trim tool (T).
 Trim away all internal overlapping circular arc segments so that only the outer boundary and
@@ -71,13 +75,22 @@ specified inner profile holes remain.
 
 <img width="662" height="272" alt="WhatsApp Image 2026-10-07 at 10 25 49 PM" src="https://github.com/user-attachments/assets/9312e408-7656-4f31-aa7c-ebe42344fdf5" />
 
+
+
 STEP 6: After finishing the sketch use finish sketch option to finalize the sketch.
 <img width="658" height="770" alt="WhatsApp Image 2026-10-07 at 10 25 50 PM" src="https://github.com/user-attachments/assets/0fcd291b-7643-4351-a147-475c326d6466" />
+
+
 STEP 7: After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
 OUTPUT:
 <img width="881" height="625" alt="Screenshot 2026-10-05 103652" src="https://github.com/user-attachments/assets/5e4b0a38-a9de-40da-bb56-d9ea9f739b46" />
+
+
 RESULT:
 <img width="490" height="364" alt="WhatsApp Image 2026-10-07 at 10 34 44 PM" src="https://github.com/user-attachments/assets/1334af2e-4dba-4f68-bc65-7f5f56d19272" />
+
+
+
 Thus the given sketch is drawn and drafted using fusion 360 tool
 
 
